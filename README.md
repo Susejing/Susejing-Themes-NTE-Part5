@@ -1,2 +1,15 @@
-# Susejing-Themes-NTE-Part5
-Kino themes Neverness to Everness / gacha aesthetic - Part 5 (8 themes)
+# Susejing Themes · NTE Clean Part 5
+
+Temas Kino de **Neverness to Everness** (solo imágenes correctas).
+
+- **8 temas** elegantes
+- Fondos 9:16 con `fit: "top"`
+
+## Instalación en Kino
+
+```
+Susejing/Susejing-Themes-NTE-Part5
+```
+
+**Autor:** Susejing  
+**Packs NTE Clean totales:** 7 (53 temas)
